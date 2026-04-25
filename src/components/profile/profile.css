@@ -1,0 +1,14 @@
+.profile {
+    position: relative;
+    width: 100%;
+}
+
+button.backBtn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}

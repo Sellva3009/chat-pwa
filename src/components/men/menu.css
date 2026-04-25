@@ -1,0 +1,26 @@
+.menu {
+
+  /* 1. Semi-transparent background */
+  background: rgba(255, 255, 255, 0.2); 
+  
+  /* 2. The blur effect (works on whatever is BEHIND the div) */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  
+  /* 3. Aesthetic details */
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle glass edge */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+
+
+    border: 1px solid rgba(255, 255, 255, 0.125);
+    width: 200px;
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    margin-left: -100px;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-around;
+    z-index: 1000; /* Ensure it stays above other content */
+}

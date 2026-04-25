@@ -1,3 +1,3 @@
-# Lama Dev Chat App Starter template
+Juzt chat is a simple chat application.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+It is for demo purpose.
